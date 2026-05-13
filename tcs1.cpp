@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-
+//changes for local to github
 int main()
 {
   int n;
